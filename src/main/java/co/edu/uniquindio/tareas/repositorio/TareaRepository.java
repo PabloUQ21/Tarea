@@ -1,13 +1,13 @@
 package co.edu.uniquindio.tareas.repositorio;
 
 import co.edu.uniquindio.tareas.model.ListaTareas;
-import co.edu.uniquindio.tareas.model.TareaFactory;
+import co.edu.uniquindio.tareas.model.MotoFactory;
 import javafx.collections.FXCollections;
 import javafx.collections.ObservableList;
 
 import java.util.List;
 
-import static co.edu.uniquindio.tareas.model.TareaFactory.*; // crear(...), crearPersonalizada(...), TipoTarea
+import static co.edu.uniquindio.tareas.model.MotoFactory.*; // crear(...), crearPersonalizada(...), TipoTarea
 
 /**
  * Repositorio de tareas (Singleton) que usa TareaFactory para crear instancias coherentes.
@@ -79,7 +79,7 @@ public class TareaRepository {
         tareas.add(crear(TipoTarea.LARGOPLAZO, "Revisar módulos JavaFX"));
 
         // Personalizada (con fechas ISO si lo necesitas)
-        tareas.add(TareaFactory.crearPersonalizada(
+        tareas.add(MotoFactory.crearPersonalizada(
                 "Enviar correos al equipo", true, "2025-10-12", "", true
         ));
     }

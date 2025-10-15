@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml">
+
+    <fx:fx :controller>application.MotoController</fx:fx:controller>
+    <top>
+        <VBox spacing="10" padding="10">
+            <Label text="Registro de Motos" style="-fx-font-size: 18; -fx-font-weight: bold;" />
+            <GridPane hgap="10" vgap="10">
+                <Label text="Placa:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtPlaca" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Marca:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtMarca" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Modelo:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtModelo" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Button text="Agregar Moto" onAction="#agregarMoto"
+                        GridPane.rowIndex="3" GridPane.columnIndex="1" />
+            </GridPane>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaMotos" prefHeight="250" prefWidth="500">
+            <columns>
+                <TableColumn fx:id="colPlaca" text="Placa" prefWidth="150"/>
+                <TableColumn fx:id="colMarca" text="Marca" prefWidth="150"/>
+                <TableColumn fx:id="colModelo" text="Modelo" prefWidth="150"/>
+            </columns>
+        </TableView>
+    </center>
+
+</BorderPane>

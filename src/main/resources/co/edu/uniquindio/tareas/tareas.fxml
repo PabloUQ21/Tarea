@@ -6,7 +6,7 @@
 
 <BorderPane xmlns="http://javafx.com/javafx"
             xmlns:fx="http://javafx.com/fxml"
-            fx:controller="co.edu.uniquindio.tareas.controller.TareasController"
+            fx:controller="co.edu.uniquindio.tareas.controller.MotoController"
             style="-fx-background-color: #f5f7fa;">
 
     <padding>
